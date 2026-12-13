@@ -4,12 +4,30 @@ import SectionHeader from './SectionHeader';
 
 const projects = [
   {
+    title: 'Silent Failures: Detecting RAG Retrieval Degradation',
+    description:
+      'A benchmark that breaks RAG retrieval on purpose, from partial embedding upgrades to stale documents, and tests which label-free signals catch the damage. Across 16 detectors on six held-out BEIR datasets, a top-score check caught stalled upgrades at 0.91–0.97 AUROC, but no single check caught every failure.',
+    tags: ['RAG', 'FAISS', 'Sentence Transformers', 'Drift Detection', 'Python'],
+    image: '/projects/silent-rag-failures.jpg',
+    imageAlt: 'Silent Failures replay of detectors reacting to a stalled embedding upgrade',
+    link: 'https://github.com/alekhyabulusu/Silent-RAG-Failures',
+  },
+  {
+    title: 'Boston Resilience Twin: Storm 311 Surge Forecasting',
+    description:
+      "An MLOps system that forecasts each evening which of Boston's 24 neighborhoods will see a surge in storm-related 311 requests the next day, published on a live map. It grades every forecast against real 311 reports, tracks fairness across richer and poorer neighborhoods, detects drift, and retrains automatically, promoting a new model only if it beats the champion.",
+    tags: ['MLOps', 'LightGBM', 'Airflow', 'GCP', 'Evidently'],
+    image: '/projects/boston-resilience-twin.jpg',
+    imageAlt: 'Boston Resilience Twin forecast map of surge chances by neighborhood',
+    link: 'https://github.com/alekhyabulusu/boston-resilience-twin',
+  },
+  {
     title: 'AURORA: Uncertainty-Aware GP Framework',
     description:
       'A region-aware Gaussian Process approximation method that identifies high-importance regions through uncertainty and density analysis, applying exact GP inference there and cheap approximations elsewhere. An audit later found its calibration gain came from a units bug; the corrected study, Predictive Variance Decides, is listed under Publications.',
     tags: ['Gaussian Processes', 'SciPy', 'k-NN', 'Kernel Methods', 'Python'],
-    image: 'https://uploads.onecompiler.io/4498vsmkh/44rq5azx7/aurora.jpeg',
-    imageAlt: 'AURORA Project',
+    image: '/projects/aurora-gp.jpg',
+    imageAlt: 'Gaussian Process fit with its uncertainty band and high-uncertainty regions highlighted',
     link: 'https://github.com/alekhyabulusu/Aurora-GP',
   },
   {

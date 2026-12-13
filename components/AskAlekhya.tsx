@@ -20,6 +20,16 @@ const KB: { keywords: string[]; answer: string }[] = [
       "AURORA is a region-aware Gaussian Process approximation she worked on: it uses uncertainty and data density to decide where to run exact GP inference and where cheap approximations will do. An audit found the original report's calibration gain came from a units bug, and once corrected AURORA underperforms the exact GP. Her corrected paper with Kameswara Sai Srikar Manda, \"Predictive Variance Decides: Region-Aware Gaussian Processes Should Adapt the Noise, Not the Approximation\", is headed to arXiv.",
   },
   {
+    keywords: ['silent', 'silent failures', 'degradation', 'drift', 'monitoring', 'faiss', 'beir', 'embedding', 'detector', 'detectors'],
+    answer:
+      "Silent Failures is her DS5500 capstone with a team of four: a benchmark that breaks RAG retrieval on purpose (partial embedding upgrades, stale documents, chunking changes, query shift, config mismatches) and tests which label-free signals notice. Across 16 detectors and six held-out BEIR datasets, a top-score check caught stalled embedding upgrades at 0.91–0.97 AUROC, but no single check caught every failure. It ships a CLI for monitoring real retrieval logs.",
+  },
+  {
+    keywords: ['boston', '311', 'mlops', 'crestlo', 'resilience', 'twin', 'storm', 'forecast', 'forecasting', 'airflow', 'neighborhood', 'neighborhoods'],
+    answer:
+      "Boston Resilience Twin is her MLOps team project: every evening it forecasts which of Boston's 24 neighborhoods will see a surge in storm-related 311 requests the next day and publishes it on a live map. It grades each forecast against real 311 reports, tracks fairness across richer and poorer neighborhoods, detects drift, and retrains automatically, running on Airflow, Cloud Run and Vertex AI with LightGBM.",
+  },
+  {
     keywords: ['salescope', 'sales', 'dashboard', 'walmart', 'analytics'],
     answer:
       "Salescope is an interactive Streamlit dashboard analyzing Walmart sales — 17+ attributes, customer segmentation across 1,000+ transactions, exploring $320K+ in revenue.",
@@ -42,7 +52,7 @@ const KB: { keywords: string[]; answer: string }[] = [
   {
     keywords: ['project', 'projects', 'work', 'built', 'portfolio', 'made'],
     answer:
-      "Alekhya has 8 featured projects across ML, NLP, and analytics — highlights: AURORA (Gaussian Processes), Course Companion (RAG QA), Salescope (analytics dashboard), Exercise Form Assessment (88.7% accuracy), and a speech-to-speech chatbot. Ask me about any one of them!",
+      "Alekhya has 10 featured projects across ML, NLP, MLOps, and analytics — highlights: Silent Failures (RAG retrieval monitoring), Boston Resilience Twin (MLOps forecasting), Course Companion (RAG QA), Salescope (analytics dashboard), Exercise Form Assessment (88.7% accuracy), and a speech-to-speech chatbot. Ask me about any one of them!",
   },
   {
     keywords: ['skill', 'skills', 'tech', 'stack', 'language', 'languages', 'tool', 'tools', 'python', 'know', 'technology', 'technologies'],
