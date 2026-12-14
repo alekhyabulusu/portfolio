@@ -18,12 +18,12 @@ const timeline: Node[] = [
     kind: 'Experience',
     title: 'Graduate Teaching Assistant',
     org: 'Northeastern University · DA5030: Intro to Machine Learning & Data Mining',
-    date: 'Sept 2026 – Present',
+    date: 'Sept 2026 – Dec 2026',
     loc: 'Boston, MA',
     bullets: [
-      'Conducting teaching sessions on ML in R: kNN, Naïve Bayes, decision trees, regression, ensembles, neural nets, and clustering',
-      'Guiding students through end-to-end ML projects; holding office hours to help debug R code and evaluate models',
-      'Grading assignments and practicums, reviewing project proposals and reports, and creating R notebooks for practice',
+      'Conducted teaching sessions on ML in R: kNN, Naïve Bayes, decision trees, regression, ensembles, neural nets, and clustering',
+      'Guided students through end-to-end ML projects; held office hours to help debug R code and evaluate models',
+      'Graded assignments and practicums, reviewed project proposals and reports, and created R notebooks for practice',
     ],
   },
   {
@@ -32,9 +32,9 @@ const timeline: Node[] = [
     org: 'IpserLab',
     date: 'June 2026 – Aug 2026',
     bullets: [
-      'Implementing OCR pipeline to extract grocery items from scanned receipts, automating inventory updates and expiration tracking',
-      'Building recommendation system for meal suggestions based on available ingredients, dietary preferences, and nutritional goals',
-      'Architecting full-stack application with React + TypeScript frontend and FastAPI backend, integrating ML pipelines for real-time suggestions',
+      'Implemented an OCR pipeline to extract grocery items from scanned receipts, automating inventory updates and expiration tracking',
+      'Built a recommendation system for meal suggestions based on available ingredients, dietary preferences, and nutritional goals',
+      'Architected a full-stack application with React + TypeScript frontend and FastAPI backend, integrating ML pipelines for real-time suggestions',
     ],
   },
   {
@@ -54,7 +54,7 @@ const timeline: Node[] = [
     anchor: 'education',
     title: 'Master of Science in Data Science',
     org: 'Northeastern University, Boston, MA',
-    date: 'Expected Dec 2026',
+    date: 'Dec 2026',
     details: 'CGPA: 3.55/4 • Algorithms, ML & Pattern Recognition, LLMs, Deep Learning, Data Mining',
   },
   {

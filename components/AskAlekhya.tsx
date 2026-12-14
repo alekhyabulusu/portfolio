@@ -7,7 +7,7 @@ const KB: { keywords: string[]; answer: string }[] = [
   {
     keywords: ['open', 'available', 'hiring', 'co-op', 'coop', 'internship', 'intern', 'opportunity', 'opportunities', 'looking', 'recruit', 'job', 'hire', 'full-time', 'full time', 'new grad', 'role', 'roles'],
     answer:
-      "Yes — Alekhya graduates in Dec 2026 and is looking for new grad full-time roles in data science and ML engineering. The quickest way to reach her is email (alekhyabulusu09@yahoo.com) or LinkedIn (linkedin.com/in/alekhyabulusu).",
+      "Yes — Alekhya recently graduated with an MS in Data Science and is looking for new grad full-time roles in data science and ML engineering. The quickest way to reach her is email (alekhyabulusu09@yahoo.com) or LinkedIn (linkedin.com/in/alekhyabulusu).",
   },
   {
     keywords: ['rag', 'langchain', 'retrieval', 'course companion', 'companion', 'ragas', 'tutor', 'qa system'],
@@ -62,12 +62,12 @@ const KB: { keywords: string[]; answer: string }[] = [
   {
     keywords: ['education', 'school', 'university', 'northeastern', 'degree', 'gpa', 'study', 'master', 'masters', 'graduate', 'grad'],
     answer:
-      "Alekhya is pursuing an MS in Data Science at Northeastern University, Boston (GPA 3.55, graduating Dec 2026), after a BS in Data Science (GPA 9.39/10). Coursework: ML & Pattern Recognition, LLMs, Deep Learning, and Data Mining.",
+      "Alekhya recently completed her MS in Data Science at Northeastern University, Boston (GPA 3.55, Dec 2026), after a BS in Data Science (GPA 9.39/10). Coursework: ML & Pattern Recognition, LLMs, Deep Learning, and Data Mining.",
   },
   {
     keywords: ['experience', 'ipserlab', 'ipser', 'internship', 'current', 'now', 'unp', 'clinician', 'discharge', 'research', 'work history', 'background', 'teaching', 'ta', 'da5030'],
     answer:
-      "Right now Alekhya is a Graduate Teaching Assistant at Northeastern for DA5030: Intro to Machine Learning & Data Mining (Sept 2026–present), leading R-based ML sessions, holding office hours, and grading projects. Before that she was an AI/ML Engineer Intern at IpserLab (June–Aug 2026): building an OCR pipeline that extracts grocery items from receipts for automated inventory & expiry tracking, a meal-recommendation system over available ingredients and dietary goals, and a full-stack React + TypeScript / FastAPI app with real-time ML. Earlier she was a Data Science Research Intern at UNP (2021–22), reaching 83% accuracy on a clinical discharge model.",
+      "Most recently Alekhya was a Graduate Teaching Assistant at Northeastern for DA5030: Intro to Machine Learning & Data Mining (Sept–Dec 2026), leading R-based ML sessions, holding office hours, and grading projects. Before that she was an AI/ML Engineer Intern at IpserLab (June–Aug 2026), where she built an OCR pipeline that extracts grocery items from receipts for automated inventory & expiry tracking, a meal-recommendation system over available ingredients and dietary goals, and a full-stack React + TypeScript / FastAPI app with real-time ML. Earlier she was a Data Science Research Intern at UNP (2021–22), reaching 83% accuracy on a clinical discharge model.",
   },
   {
     keywords: ['contact', 'email', 'reach', 'linkedin', 'github', 'connect', 'get in touch', 'phone', 'message'],

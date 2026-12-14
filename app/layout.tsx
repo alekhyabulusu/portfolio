@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   title: 'Alekhya Bulusu | Data Scientist & ML Engineer',
   description:
-    'Masters student at Northeastern University specializing in RAG architectures, Gaussian Processes, and scalable ML pipelines. Building data-driven solutions with LangChain, PyTorch, and modern NLP frameworks.',
+    'Recent MS in Data Science graduate from Northeastern University specializing in RAG architectures, Gaussian Processes, and scalable ML pipelines. Building data-driven solutions with LangChain, PyTorch, and modern NLP frameworks.',
   keywords: [
     'Data Scientist',
     'ML Engineer',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Alekhya Bulusu | Data Scientist & ML Engineer',
     description:
-      'Masters student at Northeastern University specializing in RAG architectures and scalable ML pipelines.',
+      'Recent MS in Data Science graduate from Northeastern University specializing in RAG architectures and scalable ML pipelines.',
     type: 'website',
   },
 };

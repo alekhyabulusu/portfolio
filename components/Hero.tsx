@@ -19,8 +19,8 @@ export default function Hero() {
             <RotatingTitle titles={['Data Scientist', 'ML Engineer', 'RAG Architect', 'NLP Practitioner']} />
           </p>
           <p className="hero-bio">
-            Masters student at Northeastern university with an interest in building data driven
-            solutions specializing in RAG architectures and scalable ML pipelines. I develop ML
+            Recent MS in Data Science graduate from Northeastern University, building data-driven
+            solutions with a focus on RAG architectures and scalable ML pipelines. I develop ML
             solutions using LangChain, Gaussian Processes, and modern NLP frameworks.
           </p>
           <div className="hero-actions">

@@ -1,13 +1,23 @@
 import SectionHeader from './SectionHeader';
 import FadeIn from './FadeIn';
 import CountUp from './CountUp';
-import { Target, FlaskConical } from './icons';
+import { Target, FlaskConical, Cpu } from './icons';
 
 const stats = [
-  { num: '3.55', lbl: 'Grad GPA · Northeastern' },
-  { num: '10', lbl: 'Featured projects' },
-  { num: '88.7%', lbl: 'Injury-risk accuracy · Form Assessment' },
-  { num: '0.85', lbl: 'RAGAS faithfulness · Course Companion' },
+  { num: '10+', lbl: 'Technical projects' },
+  { num: '2', lbl: 'Data Science degrees' },
+  { num: '3.55', lbl: 'Graduate GPA' },
+];
+
+const expertise = [
+  'Machine Learning & Deep Learning',
+  'Generative AI & LLMs',
+  'Natural Language Processing',
+  'RAG & Agentic AI',
+  'MLOps & Model Monitoring',
+  'Data Analytics & Visualization',
+  'Statistical Analysis',
+  'Data Engineering & ETL Pipelines',
 ];
 
 export default function About() {
@@ -21,10 +31,14 @@ export default function About() {
               <Target size={18} /> Background
             </h3>
             <p>
-              Currently pursuing my MS in Data Science at Northeastern, building on a BS in the same
-              field. I&apos;m passionate about building end-to-end solutions from exploratory
-              analysis, ML models to LLM-powered applications using Python, LangChain and modern NLP
-              frameworks.
+              I&apos;m a data scientist and a recent MS in Data Science graduate from Northeastern,
+              where I was also a Graduate TA for Intro to Machine Learning &amp; Data Mining. Before
+              that, I earned a BS in Data Science in Hyderabad.
+            </p>
+            <p>
+              I build ML systems end to end, from RAG and LLM applications to pipelines that monitor
+              and retrain models in production, and I check results as carefully as I build them.
+              I&apos;m looking for new grad full-time roles in data science and ML engineering.
             </p>
           </FadeIn>
           <FadeIn className="about-card b-focus">
@@ -32,17 +46,41 @@ export default function About() {
               <FlaskConical size={18} /> Current Focus
             </h3>
             <p>
-              Graduate student at Northeastern University developing a health and fitness app.
-              Recently built a RAG-powered QA system for coursework with 8 different tutor personas
-              using LangChain and Llama 3.1.
+              I&apos;m building{' '}
+              <a href="https://github.com/alekhyabulusu/Silent-RAG-Failures" target="_blank" rel="noopener noreferrer">
+                Silent-RAG-Failures
+              </a>
+              , which detects RAG retrieval degradation without relevance labels, and{' '}
+              <a href="https://github.com/alekhyabulusu/boston-resilience-twin" target="_blank" rel="noopener noreferrer">
+                Boston Resilience Twin
+              </a>
+              , an MLOps pipeline that forecasts storm-driven 311 demand and checks its fairness
+              across neighborhoods.
+            </p>
+            <p>
+              Before that, I was an AI/ML Engineer Intern at IpserLab, building OCR pipelines and a
+              React + FastAPI app. Lately I&apos;m also exploring game engineering, alongside agentic
+              AI and MLOps.
             </p>
           </FadeIn>
-          {stats.map((s, i) => (
-            <FadeIn key={s.num} className={`about-card b-stat b-stat-${i + 1}`}>
-              <CountUp value={s.num} className="num" />
-              <span className="lbl">{s.lbl}</span>
-            </FadeIn>
-          ))}
+          <FadeIn className="about-card b-expertise">
+            <h3>
+              <Cpu size={18} /> Areas of Expertise
+            </h3>
+            <div className="expertise-tags">
+              {expertise.map((e) => (
+                <span key={e}>{e}</span>
+              ))}
+            </div>
+          </FadeIn>
+          <FadeIn className="about-card b-stats">
+            {stats.map((s) => (
+              <div key={s.lbl} className="b-stat">
+                <CountUp value={s.num} className="num" />
+                <span className="lbl">{s.lbl}</span>
+              </div>
+            ))}
+          </FadeIn>
         </div>
       </div>
     </section>
