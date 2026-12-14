@@ -18,33 +18,25 @@ export default function InteractionEffects() {
     };
     window.addEventListener('mousemove', onMove);
 
-    const cards = reduce
-      ? []
-      : Array.from(document.querySelectorAll<HTMLElement>('.project-card'));
-    const cleanups: Array<() => void> = [];
-    cards.forEach((card) => {
-      const move = (e: MouseEvent) => {
-        const r = card.getBoundingClientRect();
-        const px = (e.clientX - r.left) / r.width - 0.5;
-        const py = (e.clientY - r.top) / r.height - 0.5;
-        card.style.transform = `perspective(900px) rotateX(${(-py * 5).toFixed(2)}deg) rotateY(${(px * 5).toFixed(2)}deg) translateY(-3px)`;
-      };
-      const leave = () => {
-        card.style.transform = '';
-      };
-      card.addEventListener('mousemove', move);
-      card.addEventListener('mouseleave', leave);
-      cleanups.push(() => {
-        card.removeEventListener('mousemove', move);
-        card.removeEventListener('mouseleave', leave);
-      });
-    });
+    // Delegated so cards re-rendered by the project filters still tilt.
+    let tilted: HTMLElement | null = null;
+    const onTilt = (e: MouseEvent) => {
+      const card = (e.target as Element).closest<HTMLElement>('.flagship-card');
+      if (tilted && tilted !== card) tilted.style.transform = '';
+      tilted = card;
+      if (!card) return;
+      const r = card.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width - 0.5;
+      const py = (e.clientY - r.top) / r.height - 0.5;
+      card.style.transform = `perspective(900px) rotateX(${(-py * 5).toFixed(2)}deg) rotateY(${(px * 5).toFixed(2)}deg) translateY(-3px)`;
+    };
+    if (!reduce) document.addEventListener('mousemove', onTilt);
 
     return () => {
       window.removeEventListener('mousemove', onMove);
+      document.removeEventListener('mousemove', onTilt);
       cancelAnimationFrame(raf);
       glow.remove();
-      cleanups.forEach((c) => c());
     };
   }, []);
 

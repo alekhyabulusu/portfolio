@@ -73,14 +73,14 @@ export default function About() {
               ))}
             </div>
           </FadeIn>
-          <FadeIn className="about-card b-stats">
+          <div className="b-stats">
             {stats.map((s) => (
-              <div key={s.lbl} className="b-stat">
+              <FadeIn key={s.lbl} className="about-card b-stat">
                 <CountUp value={s.num} className="num" />
                 <span className="lbl">{s.lbl}</span>
-              </div>
+              </FadeIn>
             ))}
-          </FadeIn>
+          </div>
         </div>
       </div>
     </section>

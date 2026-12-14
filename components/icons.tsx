@@ -151,6 +151,13 @@ export const ChevronDown = (p: IconProps) => (
   </LineIcon>
 );
 
+export const ArrowUpRight = (p: IconProps) => (
+  <LineIcon {...p}>
+    <path d="M7 17 17 7" />
+    <path d="M7 7h10v10" />
+  </LineIcon>
+);
+
 /* ---- Brand icons (filled) ---- */
 
 export const Github = (p: IconProps) => (
