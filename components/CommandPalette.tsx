@@ -37,7 +37,7 @@ export default function CommandPalette() {
       hint: 'mailto',
       action: () => {
         setOpen(false);
-        window.location.href = 'mailto:alekhyabulusu09@yahoo.com';
+        window.location.href = 'mailto:alekhyabulusu6@gmail.com';
       },
     },
     { label: 'LinkedIn', hint: 'Open', action: link('https://linkedin.com/in/alekhyabulusu') },

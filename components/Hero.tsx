@@ -57,7 +57,7 @@ export default function Hero() {
             >
               <Linkedin />
             </a>
-            <a href="mailto:alekhyabulusu09@yahoo.com" className="social-btn" aria-label="Email" title="Email">
+            <a href="mailto:alekhyabulusu6@gmail.com" className="social-btn" aria-label="Email" title="Email">
               <MailFilled />
             </a>
             <a

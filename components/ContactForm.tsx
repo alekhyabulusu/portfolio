@@ -1,7 +1,7 @@
 'use client';
 import { FormEvent, useState } from 'react';
 
-const TO = 'alekhyabulusu09@yahoo.com';
+const TO = 'alekhyabulusu6@gmail.com';
 // FormSubmit needs no API key or signup — it delivers submissions to this address.
 // The very first submission triggers a one-time confirmation email to TO; click the
 // link in it once and all future messages are delivered automatically.

@@ -16,11 +16,11 @@ export default function Contact() {
               and data science.
             </p>
             <div className="contact-list">
-              <a href="mailto:alekhyabulusu09@yahoo.com" className="contact-item">
+              <a href="mailto:alekhyabulusu6@gmail.com" className="contact-item">
                 <span className="contact-icon"><Mail size={18} /></span>
                 <div>
                   <p className="contact-label">Email</p>
-                  <p className="contact-value">alekhyabulusu09@yahoo.com</p>
+                  <p className="contact-value">alekhyabulusu6@gmail.com</p>
                 </div>
               </a>
               <a href="tel:+16172384173" className="contact-item">

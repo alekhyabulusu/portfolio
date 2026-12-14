@@ -7,7 +7,7 @@ const KB: { keywords: string[]; answer: string }[] = [
   {
     keywords: ['open', 'available', 'hiring', 'co-op', 'coop', 'internship', 'intern', 'opportunity', 'opportunities', 'looking', 'recruit', 'job', 'hire', 'full-time', 'full time', 'new grad', 'role', 'roles'],
     answer:
-      "Yes — Alekhya recently graduated with an MS in Data Science and is looking for new grad full-time roles in data science and ML engineering. The quickest way to reach her is email (alekhyabulusu09@yahoo.com) or LinkedIn (linkedin.com/in/alekhyabulusu).",
+      "Yes — Alekhya recently graduated with an MS in Data Science and is looking for new grad full-time roles in data science and ML engineering. The quickest way to reach her is email (alekhyabulusu6@gmail.com) or LinkedIn (linkedin.com/in/alekhyabulusu).",
   },
   {
     keywords: ['rag', 'langchain', 'retrieval', 'course companion', 'companion', 'ragas', 'tutor', 'qa system'],
@@ -72,12 +72,12 @@ const KB: { keywords: string[]; answer: string }[] = [
   {
     keywords: ['contact', 'email', 'reach', 'linkedin', 'github', 'connect', 'get in touch', 'phone', 'message'],
     answer:
-      "Reach Alekhya at alekhyabulusu09@yahoo.com, on LinkedIn (linkedin.com/in/alekhyabulusu), or GitHub (github.com/alekhyabulusu). She'd love to hear from you!",
+      "Reach Alekhya at alekhyabulusu6@gmail.com, on LinkedIn (linkedin.com/in/alekhyabulusu), or GitHub (github.com/alekhyabulusu). She'd love to hear from you!",
   },
   {
     keywords: ['resume', 'cv'],
     answer:
-      "Her resume is linked at the top of the page via the “View Resume” button — or just email her at alekhyabulusu09@yahoo.com.",
+      "Her resume is linked at the top of the page via the “View Resume” button — or just email her at alekhyabulusu6@gmail.com.",
   },
   {
     keywords: ['who', 'about her', 'herself', 'tell me about', 'bio'],
@@ -91,7 +91,7 @@ const KB: { keywords: string[]; answer: string }[] = [
   },
   {
     keywords: ['thank', 'thanks', 'thx'],
-    answer: 'Anytime! Reach her directly at alekhyabulusu09@yahoo.com.',
+    answer: 'Anytime! Reach her directly at alekhyabulusu6@gmail.com.',
   },
 ];
 
